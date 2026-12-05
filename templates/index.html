@@ -1,0 +1,66 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Visitor Counter</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #0f172a;
+            color: #f8fafc;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+        }
+
+        .container {
+            background-color: #1e293b;
+            padding: 40px;
+            border-radius: 16px;
+            text-align: center;
+        }
+
+        .counter {
+            font-size: 72px;
+            font-weight: bold;
+            color: #60a5fa;
+        }
+
+        button {
+            background-color: #2563eb;
+            color: white;
+            border: none;
+            padding: 12px 24px;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+
+        .subtitle {
+            color: #94a3b8;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h1>Visitor Counter</h1>
+
+        <div class="counter">{{ count }}</div>
+
+        <h2>You are the {{ count }}th visitor,</h2>
+
+        <p class="subtitle">
+            Powered by Flask, Redis and Docker
+        </p>
+
+        <button onclick="window.location.reload()">
+            Refresh Page
+        </button>
+    </div>
+</body>
+</html>
